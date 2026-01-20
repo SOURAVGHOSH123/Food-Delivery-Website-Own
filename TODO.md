@@ -1,0 +1,1 @@
+- [x] Fix middleware order in Backend/index.js - move cookieParser before routes
